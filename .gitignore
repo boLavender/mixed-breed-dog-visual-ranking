@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+weights/*.pt
+*.pt
+*.pth
+*.pkl
+dataset/
+raw_images/
+.DS_Store
