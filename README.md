@@ -27,10 +27,18 @@ Senior capstone project at the Department of Computer Science and Engineering, N
 
 ---
 
+## Project Poster Overview
+
+![Capstone Poster](assets/capstone_poster.jpg)
+
+---
+
 ## Repository Structure
 
 ```text
 mixed-breed-dog-visual-ranking/
+├── assets/
+│   └── capstone_poster.jpg
 ├── notebooks/
 │   ├── 01_pose_crop_and_dual_branch_purebred.ipynb
 │   └── 02_mixed_breed_etl_leakage_diagnosis_rehearsal.ipynb
